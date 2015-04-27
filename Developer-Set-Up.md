@@ -22,3 +22,7 @@ WIP(Work in Progress)
 Change your IDE Build and Run path to ./core/assets so that all of the assets can load in the way libGDX would like them to.
 ### Commit Code
 Once your Fork is ready to be merged with the master, send a pull request to `tsteinholz/SpaceShooter`. Make sure you keep your fork up-to-date to avoid merges with non-necessary merges or conflicts with the master branch.
+
+##Coding Conventions
+We follow the [Google Java Style] (https://google-styleguide.googlecode.com/svn/trunk/javaguide.html), All of our code is commented as completely as possible as well as Java Documented if possible or appropriate.
+
