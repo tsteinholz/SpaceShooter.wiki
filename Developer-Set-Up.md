@@ -1,9 +1,9 @@
 ##What are we using?		
--* [LibGDX](http://libgdx.badlogicgames.com/) - Java Game Framework for Engines written in as a port from native C / C++		
--* [Gradle](https://gradle.org/) - Project Automation Tool.		
--* [Git](http://git-scm.com/) - Version Control and Distribution.		
--* [Jenkins](https://jenkins-ci.org/) - An extensible open source continuous integration server.		
--* [The GNU License for open source software](https://www.gnu.org/)
+* [LibGDX](http://libgdx.badlogicgames.com/) - Java Game Framework for Engines written in as a port from native C / C++		
+* [Gradle](https://gradle.org/) - Project Automation Tool.		
+* [Git](http://git-scm.com/) - Version Control and Distribution.		
+* [Jenkins](https://jenkins-ci.org/) - An extensible open source continuous integration server.		
+* [The GNU License for open source software](https://www.gnu.org/)
 
 ##Set-up
 Must have [Gradle](https://gradle.org/) & [Git](http://git-scm.com/) installed.
