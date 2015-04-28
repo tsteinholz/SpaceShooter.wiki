@@ -1,22 +1,30 @@
+##What are we using?		
+-* [LibGDX](http://libgdx.badlogicgames.com/) - Java Game Framework for Engines written in as a port from native C / C++		
+-* [Gradle](https://gradle.org/) - Project Automation Tool.		
+-* [Git](http://git-scm.com/) - Version Control and Distribution.		
+-* [Jenkins](https://jenkins-ci.org/) - An extensible open source continuous integration server.		
+-* [The GNU License for open source software](https://www.gnu.org/)
+
 ##Set-up
 Must have [Gradle](https://gradle.org/) & [Git](http://git-scm.com/) installed.
+
 ### General
-* Fork this Repo.
-* Open up Terminal/Git Bash.
-* Use the command `git clone https://github.com/GITHUB_USER/SpaceShooter`
+1. Fork this Repo.
+2. Open up Terminal/Git Bash.
+3. Use the command `git clone https://github.com/GITHUB_USER/SpaceShooter`
 
 ### For IntelliJ Idea
-* Close all open projects (File/Close Project)
-* Click "Import Project" and choose `gradle.build`
-* Let Gradle do it's thing and your good to go!
-* Set-up Build Configuration (Run/Edit Configuration)
-* Do what the Debug Header says and call the Configuration what you would like.
+4. Close all open projects (File/Close Project)
+5. Click "Import Project" and choose `gradle.build`
+6. Let Gradle do it's thing and your good to go!
+7. Set-up Build Configuration (Run/Edit Configuration)
+8. Do what the Debug Header says and call the Configuration what you would like.
 
 ### For Eclipse
-WIP(Work in Progress)
+4. WIP(Work in Progress)
 
 ### For NetBeans
-WIP(Work in Progress)
+4. WIP(Work in Progress)
 
 ### To Debug
 Change your IDE Build and Run path to ./core/assets so that all of the assets can load in the way libGDX would like them to.
