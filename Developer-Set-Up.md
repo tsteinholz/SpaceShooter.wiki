@@ -8,22 +8,26 @@
 ##Set-up
 Must have [Gradle](https://gradle.org/) & [Git](http://git-scm.com/) installed.
 
-### General
+### For IntelliJ Idea
 1. Fork this Repo.
 2. Open up Terminal/Git Bash.
 3. Use the command `git clone https://github.com/GITHUB_USER/SpaceShooter`
-
-### For IntelliJ Idea
-4. Close all open projects (File/Close Project)
+4. Close any open projects (File/Close Project)
 5. Click "Import Project" and choose `gradle.build`
 6. Let Gradle do it's thing and your good to go!
 7. Set-up Build Configuration (Run/Edit Configuration)
 8. Do what the Debug Header says and call the Configuration what you would like.
 
 ### For Eclipse
+1. Fork this Repo.
+2. Open up Terminal/Git Bash.
+3. Use the command `git clone https://github.com/GITHUB_USER/SpaceShooter`
 4. WIP(Work in Progress)
 
 ### For NetBeans
+1. Fork this Repo.
+2. Open up Terminal/Git Bash.
+3. Use the command `git clone https://github.com/GITHUB_USER/SpaceShooter`
 4. WIP(Work in Progress)
 
 ### To Debug
