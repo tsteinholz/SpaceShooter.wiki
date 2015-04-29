@@ -1,5 +1,7 @@
 ##What are we using?		
-* [LibGDX](http://libgdx.badlogicgames.com/) - Java Game Framework for Engines written in as a port from native C / C++		
+* [LibGDX](http://libgdx.badlogicgames.com/) - Java Game Framework for Engines written in as a port from native C / C++
+* [Overlap 2D](http://overlap2d.com/) - Overlap2D allows you to separate coding from visuals.	
+* [Spine 2D](http://esotericsoftware.com/) - Spine is dedicated to 2D animation, providing an efficient workflow both for creating amazing animation and for integrating it into your games.
 * [Gradle](https://gradle.org/) - Project Automation Tool.		
 * [Git](http://git-scm.com/) - Version Control and Distribution.		
 * [Jenkins](https://jenkins-ci.org/) - An extensible open source continuous integration server.		
